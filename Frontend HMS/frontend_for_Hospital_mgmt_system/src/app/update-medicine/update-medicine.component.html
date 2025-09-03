@@ -1,0 +1,45 @@
+<br>
+<div class="container mt-4">
+  <div class="card shadow-sm border-primary">
+    <div class="card-header bg-primary text-white text-center">
+      <h4 class="mb-0">Update Medicine</h4>
+    </div>
+    <div class="card-body">
+      <form (ngSubmit)="onSubmit()">
+
+        <!-- Drug Name -->
+        <div class="mb-3">
+          <label for="drugName" class="form-label">Drug Name</label>
+          <input
+            type="text"
+            id="drugName"
+            name="drugName"
+            class="form-control"
+            placeholder="Enter Medicine Name"
+            [(ngModel)]="medicine.drugName"
+            required
+          />
+        </div>
+
+        <!-- Stock -->
+        <div class="mb-3">
+          <label for="stock" class="form-label">Stock</label>
+          <input
+            type="number"
+            id="stock"
+            name="stock"
+            class="form-control"
+            placeholder="Enter Stock"
+            [(ngModel)]="medicine.stock"
+            required
+          />
+        </div>
+
+        <!-- Submit Button -->
+        <div class="text-center">
+          <button type="submit" class="btn btn-success px-4">Update</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

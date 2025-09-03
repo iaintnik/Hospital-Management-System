@@ -1,0 +1,60 @@
+
+<nav style="margin:auto" class="navbar navbar-expand-lg bg-dark">
+  <a style="color: white;" class="navbar-brand" href="#"> MEDIHANS HEALTH GROUP</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <li class="nav-item">
+        <a style="color: white;" class="nav-link active" aria-current="page" routerLink="/home">Home</a>
+      </li>
+      <li class="nav-item">
+        <a style="color: white;" class="nav-link active" aria-current="page" routerLink="/create-patient">Add Patient</a>
+      </li>
+      <li class="nav-item">
+        <a style="color: white;" class="nav-link active" aria-current="page" routerLink="#">View Medicines</a>
+      </li>
+      <li class="nav-item">
+        <a style="color: white;" class="nav-link active" aria-current="page" routerLink="/docdash">Back</a>
+      </li>
+      <li class="nav-item">
+        <a style="color: white;" class="btn btn-warning" aria-current="page" routerLink="/home">Logout</a>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+<br>
+<div class="container">
+  <h2 class="text-center">Add New Patient</h2>
+  <form (ngSubmit)="onSubmit()" #patientForm="ngForm">
+    <div class="form-group">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter Your Name" class="form-control" [(ngModel)]="patient.name" />
+
+      <label for="age">Age:</label>
+      <input type="text" id="age" name="age" placeholder="Enter Your Age" class="form-control" [(ngModel)]="patient.age" />
+
+      <label for="blood">Blood:</label>
+      <input type="text" id="blood" name="blood" placeholder="Enter Your Blood Group" class="form-control" [(ngModel)]="patient.blood" />
+
+      <label for="prescription">Prescription:</label>
+      <input type="text" id="prescription" name="prescription" placeholder="Enter Your Prescription" class="form-control" [(ngModel)]="patient.prescription" />
+
+      <label for="dose">Dose:</label>
+      <input type="text" id="dose" name="dose" placeholder="Enter Your Dose" class="form-control" [(ngModel)]="patient.dose" />
+
+      <label for="fees">Fees:</label>
+      <input type="text" id="fees" name="fees" placeholder="Enter Your Fees" class="form-control" [(ngModel)]="patient.fees" />
+
+      <label for="urgency">Urgency:</label>
+      <input type="text" id="urgency" name="urgency" placeholder="Enter Your Urgency" class="form-control" [(ngModel)]="patient.urgency" />
+
+      <br />
+      <button type="submit" class="btn btn-success mt-2">Submit</button>
+    </div>
+  </form>
+</div>

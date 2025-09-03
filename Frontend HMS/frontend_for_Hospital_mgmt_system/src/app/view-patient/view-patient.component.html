@@ -1,0 +1,50 @@
+<nav style="margin:auto" class="navbar navbar-expand-lg bg-dark">
+  <a style="color: white;" class="navbar-brand" href="#"> MEDIHANS HEALTH GROUP</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <li class="nav-item">
+        <a style="color: white;" class="nav-link active" aria-current="page" routerLink="/home">Home</a>
+      </li>
+      <li class="nav-item">
+        <a style="color: white;" class="nav-link active" aria-current="page" routerLink="/docdash">Back</a>
+      </li>
+
+
+      <li class="nav-item">
+        <a style="color: white;" class="btn btn-warning" aria-current="page" routerLink="/home">Logout</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<br>
+<div class="container mt-4">
+  <div class="card shadow-lg border-info">
+    <div class="card-header bg-info text-white">
+      <h5 class="mb-0">Patient Details</h5>
+    </div>
+    <div class="card-body">
+      <div class="row mb-3">
+        <div class="col-md-6"><strong>ID:</strong> {{ patient.id }}</div>
+        <div class="col-md-6"><strong>Name:</strong> {{ patient.name }}</div>
+      </div>
+      <div class="row mb-3">
+        <div class="col-md-6"><strong>Age:</strong> {{ patient.age }}</div>
+        <div class="col-md-6"><strong>Blood Group:</strong> {{ patient.blood }}</div>
+      </div>
+      <div class="row mb-3">
+        <div class="col-md-6"><strong>Dose:</strong> {{ patient.dose }}</div>
+        <div class="col-md-6"><strong>Fees:</strong> ₹{{ patient.fees }}</div>
+      </div>
+      <div class="row mb-3">
+        <div class="col-md-6"><strong>Prescription:</strong> {{ patient.prescription }}</div>
+        <div class="col-md-6"><strong>Urgency:</strong> {{ patient.urgency }}</div>
+      </div>
+    </div>
+  </div>
+</div>
